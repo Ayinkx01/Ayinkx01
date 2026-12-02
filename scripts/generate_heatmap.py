@@ -91,7 +91,7 @@ def render(calendar, variant):
     )
     parts.append('<rect width="%d" height="%d" fill="%s"/>' % (width, height, theme["bg"]))
     parts.append(
-        '<text x="%d" y="%d" font-size="11" font-weight="600" fill="%s">%s &middot; %d contributions in the last year</text>'
+        '<text x="%d" y="%d" font-size="11" font-weight="600" fill="%s">%s &#183; %d contributions in the last year</text>'
         % (DAY_PAD, HEADER_H - 4, theme["text"], USERNAME, total)
     )
 
