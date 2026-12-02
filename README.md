@@ -74,9 +74,9 @@
 <p align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="output/github-contribution-heatmap-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="output/github-contribution-heatmap-light.svg" />
-  <img alt="Contribution Graph" src="output/github-contribution-heatmap-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayinkx01/Ayinkx01/main/output/contrib-heatmap-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ayinkx01/Ayinkx01/main/output/contrib-heatmap-light.svg" />
+  <img alt="Contribution Graph" src="https://raw.githubusercontent.com/Ayinkx01/Ayinkx01/main/output/contrib-heatmap-light.svg" />
 </picture>
 
 </p>

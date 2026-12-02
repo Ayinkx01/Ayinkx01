@@ -139,7 +139,7 @@ def main():
     out_dir = os.path.join(os.path.dirname(__file__), "..", "output")
     os.makedirs(out_dir, exist_ok=True)
     for variant in ("light", "dark"):
-        path = os.path.join(out_dir, "github-contribution-heatmap-%s.svg" % variant)
+        path = os.path.join(out_dir, "contrib-heatmap-%s.svg" % variant)
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(render(calendar, variant))
         print("wrote %s" % path)
