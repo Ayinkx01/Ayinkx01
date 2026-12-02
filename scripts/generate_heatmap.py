@@ -17,7 +17,6 @@ query($login: String!) {
           contributionDays {
             contributionCount
             date
-            level
           }
         }
       }
@@ -72,6 +71,13 @@ def fetch_calendar():
 def render(calendar, variant):
     weeks = calendar["weeks"]
     total = calendar["totalContributions"]
+    # GitHub dropped the per-day "level" field from its GraphQL schema, so the
+    # shade is derived from the count relative to the busiest day, the way
+    # GitHub buckets its own calendar.
+    peak = max(
+        (d["contributionCount"] for w in weeks for d in w["contributionDays"]),
+        default=0,
+    ) or 1
     theme = THEMES[variant]
 
     width = DAY_PAD + len(weeks) * STEP + 6
@@ -108,7 +114,8 @@ def render(calendar, variant):
                 int(day["date"][8:10]),
             ).weekday()
             y = GRID_TOP + weekday * STEP
-            level = min(max(day["level"], 0), 4)
+            count = day["contributionCount"]
+            level = 0 if count == 0 else min(4, (count * 4 + peak - 1) // peak)
             parts.append(
                 '<rect x="%d" y="%d" width="%d" height="%d" rx="2.5" fill="%s"/>'
                 % (x, y, CELL, CELL, theme["levels"][level])

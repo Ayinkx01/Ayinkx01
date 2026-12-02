@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Ayinkx
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+Developer;Open+Source+Contributor;Learning+Flask%2C+Docker+%26+SQL" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+%26+Rust+Developer;Soroban+Smart+Contracts;Open+Source+Maintainer" />
 
 </div>
 
@@ -10,12 +10,20 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently contributing to Open Source projects
-- 🌱 Learning **Flask, Flask API, HTML, CSS, Docker and SQL**
-- 🐍 Python Developer
-- 💡 Passionate about Backend Development and Automation
-- 🤝 Looking to collaborate on Python and Open Source projects
-- 📚 Self-taught developer who enjoys learning by building projects
+- 🔭 Maintaining open-source projects and reviewing outside contributions
+- 🦀 Writing Stellar/Soroban smart contracts in **Rust** and the React front ends around them
+- 🐍 Python developer — backend APIs, automation and tooling
+- 💡 Passionate about developer experience and on-chain applications
+- 🤝 Open to collaborating on Python, Rust and open-source projects
+- 📚 Self-taught developer who learns by shipping
+
+---
+
+## 🌟 Featured Work
+
+- 🐕 **[NovaPaws](https://ayinkxlab.github.io/novapaws/)** — generative dog NFTs on Stellar: a Soroban contract capped at 100 tokens with a React + Freighter app live on testnet.
+- 🪐 **[Stellar/Soroban](https://github.com/Stellar-Soroban)** — an organisation for on-chain apps built in the open: event ticketing and crowdfunding.
+- 🦾 **[Ai Code Assistant](https://github.com/AyinkxLab/ai-code-assistant)** — open-source AI coding assistant with read-only Stellar/Soroban tooling.
 
 ---
 
@@ -23,7 +31,7 @@
 
 <p align="left">
 
-<img src="https://skillicons.dev/icons?i=python,flask,html,css,docker,git,github,markdown,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=python,rust,ts,react,nextjs,nodejs,postgres,flask,docker,git,github,linux,vscode" />
 
 </p>
 
@@ -135,12 +143,12 @@
 
 ## 💡 Current Focus
 
-- 🚀 Building real-world Python projects
-- 🌍 Contributing to Open Source
-- 🧩 Strengthening Backend Development skills
-- 🐳 Learning Docker
-- 🌐 Improving Flask & REST API development
-- 📖 Preparing to learn SQL in depth
+- 🚀 Shipping Stellar/Soroban contracts and the apps that use them
+- 🌍 Maintaining open-source repositories and reviewing contributions
+- 🧩 Deepening Rust and smart-contract security
+- 🐳 Keeping CI honest — tests, audits and reproducible builds
+- 🌐 Building developer tooling that removes busywork
+- 📖 Learning something new in public every week
 
 ---
 
